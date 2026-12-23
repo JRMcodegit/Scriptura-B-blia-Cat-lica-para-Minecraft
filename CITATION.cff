@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Scriptura — Bíblia Católica para Minecraft"
+type: software
+authors:
+  - name: "JRMcodegit"
+    orcid: "https://orcid.org/0009-0005-8463-7301"
+version: "1.0.0-beta.1"
+date-released: "2026-12-23"
+repository-code: "https://github.com/JRMcodegit/Scriptura-B-blia-Cat-lica-para-Minecraft"
+abstract: >-
+  Datapack that organizes a Portuguese Catholic Bible edition into written
+  books for reading in Minecraft Java Edition and compatible clients.
+  The repository's MIT license applies only to original project code;
+  biblical texts, third-party transcriptions, editions, and other materials
+  may have separate rights and redistribution conditions.
+keywords:
+  - Minecraft
+  - datapack
+  - Catholic Bible
+  - Portuguese
+  - open source software
